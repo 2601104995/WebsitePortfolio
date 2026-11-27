@@ -1,0 +1,452 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    font-family: 'Poppins', sans-serif;
+    padding: 40px 20px;
+    text-align: center;
+    color: white;
+    border-bottom: 2px solid black;
+    background-color: rgba(0, 0, 0, 0.347);
+    margin: auto;
+}
+
+header h1 {
+    margin: 0 0 10px;
+    font-size: 36px;
+    color: white;
+}
+
+header p {
+    margin: 5px 0;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+body {
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    background-color: #172033;
+    background-image: url('assets/night2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#home h2 {
+    text-align: center;
+    position: relative;
+    bottom: auto;
+    margin-top: 0;
+}
+
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.home-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.portfolio-photo {
+    display: block;
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 25px;
+    border: 3px solid #388bfd;
+    outline: 2px solid rgba(88, 166, 255, 0.4);
+    outline-offset: 6px;
+    box-shadow: 0 0 20px rgba(56, 139, 253, 0.45);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    object-fit: cover;
+}
+
+.portfolio-photo:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 30px rgba(56, 139, 253, 0.8);
+}
+
+section {
+    margin-bottom: 40px;
+    padding: 24px;
+    border: 2px solid black;
+    border-radius: 30px;
+    background-color: transparent;
+    background-color: rgba(7, 55, 92, 0.484);
+    scroll-margin-top: 105px;
+}
+
+@keyframes headingGlow {
+    0% {
+        text-shadow: 0 0 12px #ffffff, 0 0 28px #388bfd, 0 0 45px #1f6feb;
+    }
+
+    70% {
+        text-shadow: 0 0 12px #ffffff, 0 0 28px #388bfd, 0 0 45px #1f6feb;
+    }
+
+    100% {
+        text-shadow: none;
+    }
+}
+
+section:target h2 {
+    animation: headingGlow 1s ease forwards;
+}
+
+
+
+#about h2 {
+    text-align: center;
+    position: relative;
+    bottom: auto;
+}
+
+#skills h2 {
+    text-align: center;
+    position: relative;
+    bottom: auto;
+}
+
+.coding-group {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.soft-skills-group {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.coding-group {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+    padding-bottom: 24px;
+    margin-bottom: 24px;
+}
+
+.skill-list {
+    flex: 1;
+}
+
+.coding-main-icon {
+    width: 150px;
+    height: auto;
+    flex-shrink: 0;
+    filter: invert(1);
+    position: relative;
+    right: 20px;
+    bottom: 10px;
+    border: black 2px solid;
+    border-radius: 50px;
+}
+
+.soft-skills-icon {
+    width: 160px;
+    height: auto;
+    flex-shrink: 0;
+    filter: invert(1);
+    position: relative;
+    right: 100px;
+    border: black 2px solid;
+    border-radius: 50px;
+}
+
+#projects {
+    margin-bottom: 40px;
+    padding: 24px;
+}
+
+#projects h2 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+.projects-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+}
+
+.project-card {
+    flex: 1;
+    min-width: 0;
+    padding: 0 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card:first-child {
+    border-right: 1px solid rgba(255, 255, 255, 0.25);
+    padding-left: 0;
+}
+
+.project-card:last-child {
+    padding-right: 0;
+}
+
+.project-card a {
+    margin-top: auto;
+    text-align: center;
+}
+
+.activity-photo {
+    display: block;
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 25px;
+    border: 3px solid #388bfd;
+    outline: 2px solid rgba(88, 166, 255, 0.4);
+    outline-offset: 6px;
+    box-shadow: 0 0 20px rgba(56, 139, 253, 0.45);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    object-fit: cover;
+    
+}
+
+.activity-photo:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 30px rgba(56, 139, 253, 0.8);
+}
+
+nav {
+    border-bottom: 2px solid black;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.196);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(8px);
+}
+
+nav a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    border: 2px solid black;
+    padding: 10px 15px;
+    border-radius: 50px;
+    background-color: rgba(38, 103, 152, 0.382);
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    color: #ffffff;
+    text-shadow: 0 0 8px #ffffff,
+        0 0 16px #388bfd;
+}
+
+
+
+
+
+#contact {
+    text-align: center;
+    background-color: transparent;
+}
+
+h2 {
+    margin-top: 0;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+h3 {
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+p {
+    margin: 20px 0;
+    color: white;
+}
+
+li {
+    margin-bottom: 8px;
+    color: white;
+}
+
+
+
+
+
+footer {
+    padding: 60px 40px;
+    text-align: center;
+    color: white;
+    background-color: transparent;
+    border-bottom: 4px solid black;
+    background-color: rgba(0, 0, 0, 0.347);
+    border-top: 4px solid black;
+}
+
+footer p {
+    margin: 0;
+}
+
+.css-lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+}
+
+.css-lightbox:target {
+    display: flex;
+}
+
+.css-lightbox img {
+    max-width: 90%;
+    max-height: 85vh;
+    border-radius: 20px;
+    border: 3px solid #388bfd;
+}
+
+.css-lightbox1 {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+}
+
+.css-lightbox1:target {
+    display: flex;
+}
+
+.css-lightbox1 img {
+    max-width: 90%;
+    max-height: 85vh;
+    border-radius: 20px;
+    border: 3px solid #388bfd;
+}
+
+.css-lightbox2 {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+}
+
+.css-lightbox2:target {
+    display: flex;
+}
+
+.css-lightbox2 img {
+    max-width: 90%;
+    max-height: 85vh;
+    border-radius: 20px;
+    border: 3px solid #388bfd;
+}
+
+/* =========================================
+   RESPONSIVE MOBILE VIEW (Phones & Tablets)
+   ========================================= */
+@media (max-width: 768px) {
+
+    /* 1. Compact sticky nav so it doesn't cover content */
+    nav {
+        gap: 8px;
+        padding: 12px 10px;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 7px 12px;
+    }
+
+    /* 2. Give sections breathing room on narrow screens */
+    main {
+        padding: 14px;
+    }
+
+    section {
+        padding: 20px 16px;
+        scroll-margin-top: 125px;
+    }
+
+    /* 3. Stack Home text and photo vertically */
+    .home {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .portfolio-photo {
+        width: 220px;
+        margin: 0 auto;
+    }
+
+    /* 4. Stack Skills groups vertically and reset desktop icon offsets */
+    .coding-group {
+        flex-direction: column;
+        text-align: left;
+    }
+
+    .soft-skills-group {
+        flex-direction: column-reverse; /* Keeps the icon above the text like Coding Skills */
+        text-align: left;
+    }
+
+    .coding-main-icon,
+    .soft-skills-icon {
+        width: 110px;
+        position: static; /* Removes right: 20px and right: 100px offsets on mobile */
+        margin: 0 auto 10px;
+    }
+
+    /* 5. Stack Project cards vertically and replace vertical divider with horizontal one */
+    .projects-row {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .project-card {
+        padding: 0;
+    }
+
+    .project-card:first-child {
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+        padding-bottom: 24px;
+    }
+}
